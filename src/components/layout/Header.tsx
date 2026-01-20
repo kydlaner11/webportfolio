@@ -6,9 +6,9 @@ import { Button } from "@/components/ui/button";
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
-  { href: "/services", label: "Services" },
+  // { href: "/services", label: "Services" },
   { href: "/projects", label: "Projects" },
-  { href: "/faq", label: "FAQ" },
+  // { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -44,7 +44,7 @@ const Header = () => {
             to="/"
             className="text-xl font-bold tracking-tight hover:opacity-70 transition-opacity"
           >
-            Developer.
+            Renaldy.
           </Link>
 
           {/* Desktop Navigation */}

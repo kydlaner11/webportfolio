@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, Award, Coffee, Heart, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { C } from "vitest/dist/chunks/reporters.d.BFLkQcL6.js";
 
 const About = () => {
   return (
@@ -12,16 +13,21 @@ const About = () => {
           <div className="relative animate-fade-in">
             <div className="aspect-[4/5] rounded-3xl bg-secondary overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent" />
-              {/* Placeholder for profile image */}
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="text-center">
-                  <div className="w-32 h-32 bg-primary/20 rounded-full mx-auto mb-4 flex items-center justify-center">
-                    <span className="text-5xl">👨‍💻</span>
-                  </div>
-                  <p className="text-muted-foreground">Developer Portrait</p>
-                </div>
+              {/* Video Element */}
+                <video
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  className="absolute inset-0 w-full h-full object-cover"
+                >
+                  <source src="/public/about.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+                
+                {/* Overlay Gradient (Optional: agar teks/elemen lain tetap terlihat jelas) */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
               </div>
-            </div>
             {/* Floating badge */}
             <div className="absolute -bottom-6 -right-6 bg-card p-6 rounded-2xl card-elevated">
               <p className="text-4xl font-bold text-primary">5+</p>
@@ -37,17 +43,13 @@ const About = () => {
                 I build digital products that solve real problems
               </h1>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Hi, I'm a passionate full-stack developer and designer with over 5 years 
-                of experience creating digital solutions for businesses of all sizes. 
-                I believe in the power of clean code, thoughtful design, and user-centered 
-                development.
+                Hi, I’m Ren. (Mickael Renaldy)
+                I’m a full-stack developer who started with code, grew curious about web design, and is now learning the business side of digital products.
               </p>
             </div>
 
             <p className="text-muted-foreground leading-relaxed">
-              My approach combines technical expertise with a strong sense of aesthetics. 
-              I don't just build websites—I craft experiences that help businesses grow 
-              and connect with their audiences in meaningful ways.
+              I’m born in 2003, based in Indonesia. I learn best by doing, not by reading too much. I like things that feel real—code, music, sport, travel, hiking. 
             </p>
 
             <div className="grid grid-cols-2 gap-6">
@@ -114,18 +116,21 @@ const About = () => {
         <div className="max-w-3xl mx-auto space-y-8">
           {[
             {
-              year: "2019 - Present",
-              title: "Senior Full-Stack Developer",
+              year: "2025 - Present",
+              company: "PT. Unichem Candi Indonesia",
+              title: "Full-Stack Developer",
               description: "Leading development teams and building scalable web applications for enterprise clients.",
             },
             {
-              year: "2017 - 2019",
-              title: "Frontend Developer",
+              year: "2024 - 2024",
+              company: "PT. Dutakom Wibawa Putra (D~NET)",
+              title: "Frontend Developer (Internship)",
               description: "Specialized in React development and UI/UX implementation for startups.",
             },
             {
-              year: "2015 - 2017",
-              title: "Junior Developer",
+              year: "2017 - 2024",
+              company: "Contract Work",
+              title: "Freelance Developer",
               description: "Started my career learning the fundamentals of web development and design.",
             },
           ].map((item, index) => (
@@ -139,7 +144,8 @@ const About = () => {
               </div>
               <div className="flex-1 pb-8 border-l border-border pl-6 relative">
                 <div className="absolute -left-1.5 top-0 w-3 h-3 rounded-full bg-primary" />
-                <h3 className="text-xl font-semibold mb-2">{item.title}</h3>
+                <h3 className="text-xl font-semibold">{item.title}</h3>
+                <h2 className="text-lg font-semibold text-primary mb-2">{item.company}</h2>
                 <p className="text-muted-foreground">{item.description}</p>
               </div>
             </div>
