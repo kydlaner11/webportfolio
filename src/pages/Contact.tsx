@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Mail, MapPin, Phone, Send, Linkedin, Github, Twitter } from "lucide-react";
+import { Mail, MapPin, Phone, Send, Linkedin, Github, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -150,7 +150,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">Email</p>
-                    <p className="font-medium">hello@developer.com</p>
+                    <p className="font-medium">mickaelg566@gmail.com</p>
                   </div>
                 </a>
                 
@@ -165,7 +165,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">WhatsApp</p>
-                    <p className="font-medium">+1 234 567 890</p>
+                    <p className="font-medium">+62 895 2430 9404</p>
                   </div>
                 </a>
                 
@@ -185,7 +185,7 @@ const Contact = () => {
               <h3 className="text-lg font-semibold mb-4">Connect with me</h3>
               <div className="flex gap-3">
                 <a
-                  href="https://linkedin.com"
+                  href="https://linkedin.com/in/mickaelrenaldy"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-3 rounded-lg bg-secondary hover:bg-foreground hover:text-background transition-colors"
@@ -194,7 +194,7 @@ const Contact = () => {
                   <Linkedin size={22} />
                 </a>
                 <a
-                  href="https://github.com"
+                  href="https://github.com/kydlaner11"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-3 rounded-lg bg-secondary hover:bg-foreground hover:text-background transition-colors"
@@ -203,14 +203,14 @@ const Contact = () => {
                   <Github size={22} />
                 </a>
                 <a
-                  href="https://twitter.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="p-3 rounded-lg bg-secondary hover:bg-foreground hover:text-background transition-colors"
-                  aria-label="Twitter"
-                >
-                  <Twitter size={22} />
-                </a>
+                href="https://instagram.com/mickael.naldy"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-3 rounded-lg bg-secondary hover:bg-foreground hover:text-background transition-colors"
+                aria-label="Instagram"
+              >
+                <Instagram size={22} />
+              </a>
               </div>
             </div>
 

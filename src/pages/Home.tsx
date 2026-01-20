@@ -46,25 +46,50 @@ const Home = () => {
               <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-primary/5 rounded-3xl" />
               <div className="absolute top-1/4 left-1/4 w-1/2 h-1/2 bg-primary/20 rounded-full blur-3xl" />
               
+              {/* Central Floating Image with Pop-out Effect */}
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 flex items-center justify-center">
+                
+                {/* 1. Lingkaran Belakang (Border Dashed) */}
+                <div className="absolute w-64 h-64 border-2 border-dashed border-primary/30 rounded-full animate-[spin_20s_linear_infinite]" />
+                
+                {/* 2. Container Foto Utama */}
+                <div className="relative w-64 h-64">
+                  {/* Background Lingkaran Biru/Putih */}
+                  <div className="absolute inset-0 bg-gradient-to-b from-primary/20 to-background rounded-full border-4 border-background shadow-2xl" />
+                  
+                  {/* Fotonya: Kita buat ukurannya lebih besar dari container agar bisa "keluar" */}
+                  <img 
+                    src="/hero.png" 
+                    alt="Profile" 
+                    className="absolute -bottom-20 left-1/2 -translate-x-1/2 w-[120%] max-w-none h-auto z-10 
+                              drop-shadow-[0_20px_20px_rgba(0,0,0,0.3)] animate-float"
+                    style={{ 
+                      // Teknik mask-image agar bagian bawah terpotong lingkaran, tapi atas bebas
+                      maskImage: 'linear-gradient(to bottom, black 0%, black 100%)',
+                      WebkitMaskImage: 'radial-gradient(circle at center 40%, black 50%, transparent 50.5%)',
+                      maskPosition: 'bottom'
+                    }}
+                  />
+                </div>
+              </div>
+
               {/* Floating Cards */}
-              <div className="absolute top-10 right-10 p-6 bg-card rounded-2xl card-elevated">
+              <div className="absolute top-10 right-10 p-6 bg-card rounded-2xl card-elevated z-20 animate-float" style={{ animationDelay: "1s" }}>
                 <Code2 size={32} className="text-primary mb-2" />
                 <p className="font-semibold">Clean Code</p>
               </div>
               
-              <div className="absolute bottom-20 left-10 p-6 bg-card rounded-2xl card-elevated">
+              <div className="absolute bottom-20 left-10 p-6 bg-card rounded-2xl card-elevated z-20 animate-float">
                 <Palette size={32} className="text-primary mb-2" />
                 <p className="font-semibold">Modern Design</p>
               </div>
-              
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 border-2 border-dashed border-primary/30 rounded-full" />
             </div>
           </div>
         </div>
       </section>
 
       {/* Stats Section */}
-      <section className="section-container section-padding border-t border-border">
+      {/* <section className="section-container section-padding border-t border-border">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
           {[
             { number: "5+", label: "Years Experience" },
@@ -82,7 +107,7 @@ const Home = () => {
             </div>
           ))}
         </div>
-      </section>
+      </section> */}
 
       {/* Services Preview */}
       <section className="section-container section-padding">

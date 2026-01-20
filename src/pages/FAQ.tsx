@@ -63,7 +63,7 @@ const FAQ = () => {
       {/* FAQ Accordion */}
       <section className="section-container pb-20 lg:pb-32">
         <div className="max-w-3xl">
-          <Accordion type="single" collapsible className="space-y-4">
+          <Accordion type="single" collapsible className="space-y-4" defaultValue="item-0">
             {faqs.map((faq, index) => (
               <AccordionItem
                 key={index}
